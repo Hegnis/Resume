@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="dark light">
+    <meta name="description"
+      content="Project Two — YOUR NAME portfolio project.">
+    <title>Swamplands — Amiteshwar</title>
+    <script>const t = localStorage.getItem("portfolio-theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t;</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap"
+      rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+  </head>
+
+  <body data-page="projects">
+    <canvas id="interactive-grid" class="interactive-grid"
+      aria-hidden="true"></canvas>
+    <div class="page-glow" aria-hidden="true"></div>
+    <button class="theme-toggle" data-theme-toggle type="button"
+      aria-label="Switch theme">
+      <svg class="icon" data-sun viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="4" />
+        <path
+          d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" />
+      </svg>
+      <svg class="icon" data-moon viewBox="0 0 24 24">
+        <path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5 8.5 8.5 0 1 0 20.5 14.2z" />
+      </svg>
+    </button>
+    <div class="site-shell">
+      <aside class="sidebar">
+        <a class="brand-mark" href="../index.html" aria-label="Home">YR</a>
+        <div class="profile">
+          <h1 class="profile-name">Amiteshwar</h1>
+        </div>
+        <div class="sidebar-divider"></div>
+        <div class="contact-mini">
+          <a class="contact-mini-item"
+            href="mailto:your.email@example.com"><span
+              class="contact-mini-icon"><svg
+                class="icon" viewBox="0 0 24 24">
+                <rect x="3" y="5" width="18" height="14" rx="2" />
+                <path d="m3 7 9 6 9-6" />
+              </svg></span><span><span
+                class="contact-mini-label">Email</span><span
+                class="contact-mini-value">amiteshwars800@example.com</span></span></a>
+          <div class="contact-mini-item"><span class="contact-mini-icon"><svg
+                class="icon" viewBox="0 0 24 24">
+                <path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0z" />
+                <circle cx="12" cy="10" r="2.5" />
+              </svg></span><span><span
+                class="contact-mini-label">Location</span><span
+                class="contact-mini-value">Punjab, India</span></span></div>
+        </div>
+        <div class="sidebar-divider"></div>
+        <div class="socials" aria-label="Social links"><a href="#"
+            aria-label="LinkedIn">in</a><a href="#"
+            aria-label="GitHub">GH</a><a href="#"
+            aria-label="Website">WWW</a></div>
+      </aside>
+      <main class="main-panel">
+        <header class="top-nav">
+          <button class="mobile-menu" data-menu-toggle type="button"
+            aria-expanded="false" aria-controls="site-nav"
+            aria-label="Open navigation"><svg class="icon" viewBox="0 0 24 24">
+              <path d="M4 7h16M4 12h16M4 17h16" />
+            </svg></button>
+          <nav id="site-nav" class="nav-links" data-navigation
+            aria-label="Primary">
+            <a href="../index.html" data-nav="about">About</a><a
+              href="../resume.html" data-nav="resume">Resume</a><a
+              href="../projects.html" data-nav="projects">Portfolio</a><a
+              href="../blog.html" data-nav="blog">Blog</a><a
+              href="../contact.html" data-nav="contact">Contact</a>
+          </nav>
+        </header>
+        <div class="page-content">
+          <section data-reveal><a class="project-link" href="../blog.html">←
+              Back to Blogs</a>
+            <h2 class="page-heading" style="margin-top:18px">On Swamplands
+              Conjecture</h2>
+            <div class="heading-line"></div>
+            <p class="prose">This blog would discuss very active swamplands
+              program in String theory, I have tried to write it down for people
+              who aren’t acquainted with string theory literature; in hopes of
+              communicating the powerful insights that it provides in the realm
+              of string theory or quantum-gravity altogether. </p>
+            <div><img class="project-detail-cover"
+                src="../images/swamplands.png" alt="Project Two">
+            </div>
+          </section>
+          <section data-reveal>
+            <p>The Swamplands, as the name suggests, is a research program that
+              was initiated to impose constraints on a theory where gravity and
+              quantum mechanics can be coupled(that is called UV-completion in
+              the technical literature). First we have to understand that a
+              quantum theory where gravity can be coupled is described by a
+              quantum field theory. That particular quantum field theory is only
+              relevant on certain scales, so when accounting for such scale
+              differences we would call it an “effective field theory”,
+              illustrating the effectivity of the theory to some particular
+              energy scale. We know that gravity and quantum mechanics can only
+              be
+              meaningfully coupled at the "Plank Scale".
+              <br>
+              Now, we discuss the so-called landscape of these effective field
+              theories. A very long standing fact is that not all of these
+              effective
+              field theories are consistent. So, when we try to couple them to
+              gravity(or even more generally, when we try to couple them
+              to, say a weak force). This means that there are theories that are
+              canonically in the “swamplands” because we are not interested in
+              such theories when talking about quantum gravity.
+              <br>
+              Another popular reference is that String theory establishes a
+              landscape of approximately 100^500 vacua, These are be described
+              by an appropriate effective field theory. One of the power ideas
+              of the swamplands is actually to describe the effective field
+              theories in a universal sense, as to provide insights into quantum
+              gravity in a way that is appealing to theorists from all over
+              physics.
+              <br>
+              To sum up, we have seen we have a landscape of quantum theories
+              that can be “completed” to couple to gravity, If it maintains its
+              consistency. It would be of interest to us(not to overshadow the
+              fact that inconsistent theories are still widely studied)
+              <br>
+              One of the more power ideas that this program has, it is that it
+              realizes effective field theories coupled to gravity, from a
+              top-down approach. To implore this further, the swamplands
+              establishes conjectures to account for these consistencies within
+              the landscapes, providing holographic and mathematically tractable
+              insights into quantum gravity.
+              <br>
+              The truth of these conjectures have been very widely studied in
+              holographic setups. I must recount what holography is aswell.
+              Holography includes a gravitational theory on a spacetime (called
+              the bulk) with a non gravitational theory on the boundary of this
+              spacetime. The gravitational and non gravitational theories are
+              dual to each other and every object/phenomenon in one theory has a
+              dual object/phenomenon in the other theory
+              <img src="../images/holography.webp">
+              It's also worth emphasizing that Holography is ubiquitus amoung
+              physicists.
+
+              <br>
+              <br>
+              Let's take an example of a very popular and likely the most well
+              known conjecture in the
+              swamplands. The "No Global Symmetries" conjecture. The statement
+              of the conjecture simply states that “For a theory that couples to
+              gravity, one can’t have a global symmetry”.
+              The most well known arguments come from black hole physics.
+              Suppose that we do have a global symmetry in a quantum
+              gravitational theory and we have some matter charged under this
+              symmetry. Let’s throw this matter in the black hole. What happens
+              then? We know that there is a well known theorem about black hole
+              physics called the no hair theorem. This canonical statement of
+              this theorem says that the only properties of a black hole that an
+              outside observer can measure are its mass, electric charge and its
+              angular momentum.
+
+              The reason why electrical charge can be measured from outside is
+              that electric charge gives rise to a long range field (i.e. the
+              electric field) which can be measured by an outside observer by
+              measuring the flux of this field and using Gauss’ law. However,
+              matter charged under a global symmetry doesn’t produce a long
+              range field like the electric field, and thus, there is no way for
+              an outside observer to measure the global charge of a black hole.
+              This means that for a black hole with a given mass, there are
+              multiple “versions” with each version having a different amount of
+              global charge on it. Moreover, this global charge can be
+              arbitrarily high as there is no reason to have a limit on this
+              global charge. This implies that a black hole with a given mass
+              would have infinite different versions and hence, an infinite
+              entropy, which is in clear contradiction with Bekenstein-Hawking
+              entropy formula.
+            </section>
+          </div>
+          <footer class="footer">© <span data-year></span> Amiteshwar. All
+            rights reserved.</footer>
+        </main>
+      </div>
+      <script src="../js/main.js" defer></script>
+    </body>
+
+  </html>

@@ -464,7 +464,7 @@ const researchPapers = {
       "An independent study of the proof architecture surrounding the unramified and global geometric Langlands program, together with an examination of its mathematical and physical interpretations.",
 
     pdf:
-      "research/papers/geometric-langlands.pdf",
+      "research/papers/Geometric_Langlands_Exposition.pdf",
 
     tags: [
       "Geometric Langlands",
